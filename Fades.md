@@ -4,6 +4,8 @@
 
 Fade to the target room.
 
+![Crossfade](img/tt_crossfade.gif)
+
 ### Options
 
 | Name | Default Value | Description |
@@ -14,6 +16,8 @@ Fade to the target room.
 ## `tt_fade_colour`
 
 Fade to the given solid colour, then to the target room.
+
+![Fade through solid colour](img/tt_fade_colour.gif)
 
 ### Options
 
