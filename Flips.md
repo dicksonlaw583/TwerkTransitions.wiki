@@ -10,9 +10,9 @@ Flip the screen horizontally as though it is spinning around its vertical axis.
 
 | Name | Default Value | Description |
 | :-- | :-- | :-- |
-| `spins` | `1` | Number of flips to perform before settling on the target room |
-| `spinType` | `te_swing` | The tweening for the spinning angle |
-| `time` | `TWERK_TRANS_DURATION` | The duration of the transition |
+| `spins` | `1` | Number of flips to perform before settling on the target room. |
+| `spinType` | `te_swing` | The tweening for the spinning angle. |
+| `time` | `TWERK_TRANS_DURATION` | The duration of the transition. |
 
 ## `tt_flip_vertical`
 
@@ -24,6 +24,6 @@ Flip the screen vertically as though it is spinning around its horizontal axis.
 
 | Name | Default Value | Description |
 | :-- | :-- | :-- |
-| `spins` | `1` | Number of flips to perform before settling on the target room |
-| `spinType` | `te_swing` | The tweening for the spinning angle |
-| `time` | `TWERK_TRANS_DURATION` | The duration of the transition |
+| `spins` | `1` | Number of flips to perform before settling on the target room. |
+| `spinType` | `te_swing` | The tweening for the spinning angle. |
+| `time` | `TWERK_TRANS_DURATION` | The duration of the transition. |
