@@ -46,7 +46,7 @@ Wipe the new screen right and cover the old screen.
 
 ### `tt_wipe_up`
 
-Wipe the new screen right and cover the old screen.
+Wipe the new screen up and cover the old screen.
 
 ![Wipe up](img/tt_wipe_up.gif)
 
@@ -145,4 +145,5 @@ Wipe the old screen out as 4 quadrants and reveal the new screen underneath.
 | `fadeType` | `undefined` | If specified, apply a fading effect using the given tweening to the new screen as it wipes in. |
 | `wipeType` | `te_bounce_out` | The tweening to use when wiping the new screen in. |
 | `time` | `TWERK_TRANS_DURATION` | The duration of the transition. |
+
 

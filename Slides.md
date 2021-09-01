@@ -46,7 +46,7 @@ Slide the new screen right and cover the old screen.
 
 ### `tt_slide_up`
 
-Slide the new screen right and cover the old screen.
+Slide the new screen up and cover the old screen.
 
 ![Slide up](img/tt_slide_up.gif)
 
@@ -145,4 +145,5 @@ Slide the old screen out as 4 quadrants and reveal the new screen underneath.
 | `fadeType` | `undefined` | If specified, apply a fading effect using the given tweening to the new screen as it moves in. |
 | `slideType` | `te_bounce_out` | The tweening to use when moving the new screen in. |
 | `time` | `TWERK_TRANS_DURATION` | The duration of the transition. |
+
 
